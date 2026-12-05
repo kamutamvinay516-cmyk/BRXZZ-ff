@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incoming Game Ping &amp; Call — Nightshift 6</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9d0ace80eef648a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0E7A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E21E49',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#CC003C',
+        'dark-on-secondary-container': '#FFDCDC',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between px-page-margin py-8 gap-6" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Context Strip -->
+    <header class="flex items-center justify-between gap-3">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container text-light-on-surface">
+        <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">stadia_controller</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Nightshift 6 · Private</span>
+      </div>
+      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Just now</span>
+    </header>
+
+    <!-- Main Incoming Ping Hero -->
+    <main class="flex-1 flex flex-col justify-center items-center text-center gap-6">
+      <div class="relative">
+        <div class="w-28 h-28 rounded-full ring-4 ring-light-primary/20 p-1 bg-light-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9dLj7-D-DXd-I9lxbhzIyQsXSntFa1ZQaP64-7Cn8iBYPvviVrjbLrffQVpB_Cvt52ghcA2_hLt2iriiz60eZw4O8Bz7IJKDR42HptqmYkIL09-12CwUqGgKNyJuWEyRTZ20l7DnckgPJeHE62q6av8eb7h0cgtEeEKNXDcBveP5ynyNEogT-h1wOoaPR5GpnvsyozYVT7l3oRH41CyjdRXRl1H2wzGExCV5FS3kpyOcyjMfF" alt="Maya" class="w-full h-full rounded-full object-cover" data-stitch-original-src="d20a61f5114f4258===../../images/avatar_maya.jpg">
+        </div>
+        <span class="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications_active</span>
+        </span>
+      </div>
+
+      <div class="flex flex-col items-center gap-2">
+        <span class="px-3 py-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">GAME PING</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface mt-1" data-design-text-token="display-lg-mobile">Helldivers 2</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">
+          Maya pinged the squad: &#34;Need 1 more for Helldive run — hopping on now&#34;
+        </p>
+      </div>
+
+      <!-- Live Voice Room Preview -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full bg-light-surface-container-lowest rounded-lg p-4 shadow-sm flex items-center justify-between gap-3 text-left">
+        <div class="flex items-center gap-3">
+          <div class="flex -space-x-2 shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9dLj7-D-DXd-I9lxbhzIyQsXSntFa1ZQaP64-7Cn8iBYPvviVrjbLrffQVpB_Cvt52ghcA2_hLt2iriiz60eZw4O8Bz7IJKDR42HptqmYkIL09-12CwUqGgKNyJuWEyRTZ20l7DnckgPJeHE62q6av8eb7h0cgtEeEKNXDcBveP5ynyNEogT-h1wOoaPR5GpnvsyozYVT7l3oRH41CyjdRXRl1H2wzGExCV5FS3kpyOcyjMfF" alt="Maya" class="w-9 h-9 rounded-full object-cover ring-2 ring-light-surface-container-lowest" data-stitch-original-src="d20a61f5114f4258===../../images/avatar_maya.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWEfKdv0UVbdJ7GPZvI6fpW9LO2mqrcEheTUllGfK3vaK0ZVAxZ3MsSQe6ZW7MSxUQRSrnrxjcKM2R6TzgO5ONxWLTWYRoNA3LfKsPJr_hf7hUqQ4M2Wm5DbraqoOATlKlVEBY7pQcDbKbC5585n3_T3cfpAt3fT7Oy_kYa-sLSnO3Tja9YbyHRx8tWiS9bhNBWShyXTgh-GOSNK8R4RuiLTMTL6upz7Ya7NoHY7qNVsHW2DaC" alt="Liam" class="w-9 h-9 rounded-full object-cover ring-2 ring-light-surface-container-lowest" data-stitch-original-src="dfac10ab1f8b59ad===../../images/avatar_liam.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8EkQNh25_d_eYdNWy4CH8L6OkzPfJ5Wrgxlogi7w37g7lyjKmHa6Q-3QRJBk2uOiUr_ukdVZZnmZTLe3GTAi8FSMXVSBYx7lzaFb_yPi2OE5nwavy-38HgwVfhZtjA-Pvi1VDo_wIEQaIcbHxjpu1j22D-_joklhzGDj2ymYSKN-VHP0pYt1TXw5P_QwDV7du5rVAkwZwAhqTTJmtJhG8_X0-wu55my1iQxLjYiBifNgPseEy" alt="Noah" class="w-9 h-9 rounded-full object-cover ring-2 ring-light-surface-container-lowest" data-stitch-original-src="0f6bf652580e9c96===../../images/avatar_noah.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Squad Voice Live</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3 teammates talking</span>
+          </div>
+        </div>
+        <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">24:18</span>
+      </article>
+
+      <p id="response-status" class="hidden font-body text-body-sm text-success text-center" data-design-text-token="body-sm">
+        Response sent to Nightshift 6.
+      </p>
+    </main>
+
+    <!-- Action Stack -->
+    <footer class="flex flex-col gap-3">
+      <button id="join-call-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg">Join Voice Call</span>
+      </button>
+
+      <div class="grid grid-cols-2 gap-3">
+        <button id="ready-5m-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded bg-light-surface-container text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+          <span data-design-text-token="label-lg">In 5 Min</span>
+        </button>
+
+        <button id="decline-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          <span data-design-text-token="label-lg">Not Tonight</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const statusEl = document.getElementById('response-status');
+      const setStatus = (msg) => {
+        if (!statusEl) return;
+        statusEl.textContent = msg;
+        statusEl.classList.remove('hidden');
+      };
+      document.getElementById('join-call-btn')?.addEventListener('click', () => setStatus('Connecting to Helldivers 2 Voice...'));
+      document.getElementById('ready-5m-btn')?.addEventListener('click', () => setStatus('Let Maya know you are hopping on in 5 min.'));
+      document.getElementById('decline-btn')?.addEventListener('click', () => setStatus('Marked as unavailable for tonight.'));
+    })();
+  </script>
+
+
+</body></html>
